@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HashBoy | Pagina Ufficiale</title>
+    <style>
+        :root {
+            --gold: #D4AF37; --amber: #FFBF00; --orange: #E67E22; 
+            --dark-red: #8B0000; --turquoise: #40E0D0; --sand: #F4E4C1;
+            --dark-bg: #1A0F0A; --text-light: #F5F5DC;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--dark-bg); color: var(--text-light);
+            min-height: 100vh; padding: 20px;
+            background-image: radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 30%);
+        }
+        .container { max-width: 500px; margin: 0 auto; }
+        .logo-section { text-align: center; padding: 20px 0; }
+        .logo-circle {
+            width: 100px; height: 100px; margin: 0 auto 15px;
+            border: 2px solid var(--gold); border-radius: 50%;
+            display: flex; flex-direction: column; justify-content: center;
+            background: rgba(26, 15, 10, 0.9); box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+        }
+        .brand-name {
+            font-size: 1.8rem; font-weight: bold; color: var(--gold);
+            text-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+        }
+        .official-tag {
+            font-size: 0.7rem; letter-spacing: 2px; color: var(--sand);
+            text-transform: uppercase; margin-top: 3px;
+        }
+        .tagline {
+            font-size: 1.1rem; color: var(--amber); font-style: italic;
+            margin: 15px 0 25px; padding: 0 10px;
+        }
+        .content-box {
+            background: rgba(26, 15, 10, 0.85); border: 1px solid var(--gold);
+            border-radius: 10px; padding: 20px; margin: 15px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        .section-title {
+            font-size: 1.3rem; color: var(--gold); margin-bottom: 15px;
+            text-align: center; display: flex; align-items: center; justify-content: center;
+            gap: 8px;
+        }
+        .video-container {
+            background: #000; border-radius: 8px; overflow: hidden;
+            margin: 15px 0; position: relative; padding-bottom: 56.25%;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .video-placeholder {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            display: flex; flex-direction: column; justify-content: center;
+            align-items: center; background: linear-gradient(135deg, var(--dark-bg) 0%, #2A1A10 100%);
+            color: var(--sand);
+        }
+        .video-icon {
+            font-size: 2.5rem; color: var(--gold); margin-bottom: 10px;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); }
+        }
+        .video-text { font-size: 0.9rem; text-align: center; padding: 0 15px; }
+        .highlight { color: var(--gold); font-weight: 600; }
+        .description {
+            font-size: 0.95rem; line-height: 1.5; margin-top: 15px;
+            color: rgba(245, 245, 220, 0.9);
+        }
+        .cta-button {
+            display: block; background: linear-gradient(135deg, var(--gold), var(--orange));
+            color: var(--dark-bg); padding: 14px 25px; border-radius: 25px;
+            text-decoration: none; font-weight: 600; font-size: 1rem;
+            text-align: center; margin: 20px auto; width: 90%;
+            box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4);
+            transition: transform 0.3s;
+        }
+        .cta-button:hover { transform: translateY(-3px); }
+        .user-contact {
+            background: rgba(0, 50, 40, 0.2); border: 1px solid rgba(64, 224, 208, 0.2);
+            border-radius: 8px; padding: 15px; margin-top: 20px; text-align: center;
+        }
+        .user-id {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: rgba(0, 30, 25, 0.5); padding: 12px 20px;
+            border-radius: 6px; font-family: monospace; font-size: 0.9rem;
+            border: 1px solid rgba(64, 224, 208, 0.3); margin-top: 10px;
+        }
+        .footer {
+            text-align: center; padding: 25px 0 15px; color: var(--sand);
+            font-size: 0.8rem; border-top: 1px solid rgba(212, 175, 55, 0.2);
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Logo -->
+        <div class="logo-section">
+            <div class="logo-circle">
+                <div class="brand-name">HashBoy</div>
+                <div class="official-tag">Official Page</div>
+            </div>
+            <p class="tagline">Prodotti finiti di sola qualità eccelsa</p>
+        </div>
+
+        <!-- Video -->
+        <div class="content-box">
+            <div class="section-title">🎥 Video Prodotto</div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <div class="video-icon">▶️</div>
+                    <div class="video-text">Video prodotto HashBoy<br><span class="highlight">[Inserire embed video]</span></div>
+                </div>
+            </div>
+            <div class="description">
+                Scopri l'eccellenza HashBoy. Prodotti premium con atmosfera arabo-marocchina.
+                <br><br>
+                <span class="highlight">Nel link in biografia:</span> esposizioni prodotti finiti di qualità eccelsa.
+            </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="content-box">
+            <div class="section-title">💬 Contattaci</div>
+            <div class="description">
+                Per contattarci usa <strong>Element App intuitiva</strong>
+            </div>
+            
+            <a href="https://element.io/get-started" class="cta-button" target="_blank">
+                📲 Scarica Element App
+            </a>
+            
+            <div class="user-contact">
+                <div>Aggiungi e scrivi a:</div>
+                <div class="user-id">
+                    <span>@</span>
+                    <span>hashboy:matrix.org</span>
+                </div>
+                <div style="margin-top: 12px; font-size: 0.85rem;">
+                    Scrivi per informazioni, prezzi e ordini
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            © HashBoy Official Page<br>
+            Tradizione arabo-marocchina · Qualità eccelsa
+        </div>
+    </div>
+
+    <script>
+        // Smooth scroll and animations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add subtle entrance animation to boxes
+            const boxes = document.querySelectorAll('.content-box');
+            boxes.forEach((box, index) => {
+                box.style.opacity = '0';
+                box.style.transform = 'translateY(20px)';
+                box.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                
+                setTimeout(() => {
+                    box.style.opacity = '1';
+                    box.style.transform = 'translateY(0)';
+                }, 200 + (index * 100));
+            });
+            
+            // Handle video placeholder click
+            document.querySelector('.video-placeholder').addEventListener('click', function() {
+                alert('Sostituire questo elemento con il codice embed del video reale del prodotto HashBoy.');
+            });
+        });
+    </script>
+</body>
+</html>
